@@ -42,7 +42,7 @@ A simple Flutter e-commerce app with **product listing**, **product details**, *
 
 ```bash
 # Clone this repo
-git clone https://github.com/yourusername/flutter_ecommerce_app.git
+git clone (https://github.com/santhoshkumar-rsk/e-commerce.git)
 
 # Move into folder
 cd flutter_ecommerce_app
